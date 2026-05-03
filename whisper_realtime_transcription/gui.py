@@ -15,7 +15,8 @@ import numpy as np
 import sounddevice as sd
 import torch
 from PySide6.QtCore import QTimer, QRectF, Qt, Signal
-from PySide6.QtGui import QKeySequence, QLinearGradient, QColor, QPainter, QPainterPath, QTextCursor
+from PySide6.QtGui import QKeySequence, QLinearGradient, QColor, QPainter, QPainterPath, QTextCursor, QShortcut
+
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
@@ -30,7 +31,6 @@ from PySide6.QtWidgets import (
     QTextEdit,
     QVBoxLayout,
     QWidget,
-    QShortcut,
 )
 from transformers import WhisperForConditionalGeneration, WhisperProcessor
 
