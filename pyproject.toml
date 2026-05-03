@@ -15,6 +15,7 @@ dependencies = [
     "sounddevice>=0.4.0",
     "numpy>=1.24.0",
     "pyside6>=6.5.0",
+    "huggingface_hub[hf_xet]",
 ]
 
 [project.optional-dependencies]
